@@ -1,0 +1,13 @@
+AI-Driven Emotion Detection and Personalized Learning Support Platform
+
+This project focuses on identifying student emotions during the learning process and providing personalized academic support using Artificial Intelligence.
+
+The system accepts student learning-related text as input and analyzes emotions using multiple AI models including Machine Learning, BiLSTM Deep Learning model, and BERT Transformer model.
+
+An ensemble majority voting technique is used to combine model predictions and improve emotion classification reliability. The detected emotions include Confused, Frustrated, Bored, Curious, and Confident.
+
+Based on the detected emotion, the system provides personalized learning resources and generates adaptive guidance using Gemini Generative AI.
+
+The platform also includes student feedback collection, emotion history tracking, analytics dashboard, model comparison, and downloadable reports for educators.
+
+This system helps improve digital learning experiences by understanding student emotions and providing intelligent learning assistance.
